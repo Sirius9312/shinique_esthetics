@@ -337,9 +337,9 @@ class ShiniqueEsthetics {
 
   bindEvents() {
     document.addEventListener('click', (e) => this.onClick(e));
-    document.addEventListener('touchstart', (e) => this.onTouchStart(e));
-    document.addEventListener('touchmove', (e) => this.onTouchMove(e));
-    document.addEventListener('touchend', (e) => this.onTouchEnd(e));
+    document.addEventListener('touchstart', (e) => this.onTouchStart(e), {passive: false});
+    document.addEventListener('touchmove', (e) => this.onTouchMove(e), {passive: false});
+    document.addEventListener('touchend', (e) => this.onTouchEnd(e), {passive: false});
     document.querySelector('[data-js-run-rine-header-list]').addEventListener('animationiteration', () => this.animationHeaderRunLineIteration());
     document.querySelector('[data-js-run-rine-burger-menu-list]').addEventListener('animationiteration', () => this.animationBurgerMenuRunLineIteration());
 
